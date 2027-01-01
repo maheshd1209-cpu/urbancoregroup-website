@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Urban Core Group — Building trust. Creating value.">
+<title>Urban Core Group</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--ink:#f4f7fb;--muted:#aab7c8;--accent:#32c5df;--line:#26364b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;background:#0b1220ed;border-bottom:1px solid var(--line);z-index:5}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;font-size:1.2rem;letter-spacing:.3px}.brand span{color:var(--accent)}nav{display:flex;gap:25px;color:var(--muted);font-size:.95rem}nav a:hover{color:var(--accent)}
+.hero{padding:100px 0 90px;background:radial-gradient(ellipse at 80% 10%,#16445b 0,transparent 42%),linear-gradient(135deg,#0b1220,#101d31)}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.06;max-width:760px;margin:18px 0}.hero p{max-width:620px;color:var(--muted);font-size:1.15rem}.btn{display:inline-block;margin-top:22px;padding:13px 22px;border-radius:7px;background:var(--accent);color:#07121b;font-weight:800}.section{padding:76px 0}.section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 12px}.lead{color:var(--muted);max-width:700px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.card{padding:25px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}.card h3{margin:0 0 9px}.card p{color:var(--muted);margin:0}.about{background:#0e1929}.contact{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.contactbox{padding:25px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}.contactbox p{margin:9px 0;color:var(--muted)}.contactbox a{color:var(--accent);overflow-wrap:anywhere}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:700px){nav{gap:12px;font-size:.8rem}.nav{height:64px}.grid,.contact{grid-template-columns:1fr}.hero{padding:75px 0}.section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">URBAN <span>CORE</span> GROUP</a><nav><a href="#about">About</a><a href="#services">What We Do</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">URBAN CORE GROUP</div><h1>Building trust.<br>Creating value.</h1><p>A professional group focused on dependable service, meaningful relationships and long-term value.</p><a class="btn" href="#contact">Get in touch</a></div></section>
+<section class="section" id="services"><div class="wrap"><div class="eyebrow">Our approach</div><h2>Built around your needs</h2><p class="lead">We believe in clear communication, reliable execution and putting people first. Connect with us to learn more about our work.</p><div class="grid"><article class="card"><h3>Professional Services</h3><p>A thoughtful, quality-first approach to every engagement.</p></article><article class="card"><h3>Business Solutions</h3><p>Practical solutions shaped around real needs and goals.</p></article><article class="card"><h3>Customer Commitment</h3><p>Responsive support and relationships built on trust.</p></article></div></div></section>
+<section class="section about" id="about"><div class="wrap"><div class="eyebrow">About us</div><h2>Focused on trust and value</h2><p class="lead">Urban Core Group is committed to professionalism, consistency and building lasting relationships. Our website will share more about our services and the people we work with.</p></div></section>
+<section class="section" id="contact"><div class="wrap contact"><div><div class="eyebrow">Contact</div><h2>Let's start a conversation.</h2><p class="lead">Reach out to discuss an enquiry or learn more about Urban Core Group.</p></div><div class="contactbox"><p><strong>Phone</strong><br><a href="tel:+919403012629">+91 94030 12629</a></p><p><strong>Email</strong><br><a href="mailto:info@urbancoregroup.in">info@urbancoregroup.in</a></p><p><strong>Website</strong><br><a href="https://urbancoregroup.in">urbancoregroup.in</a></p><a class="btn" href="https://wa.me/919403012629">WhatsApp us</a></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Urban Core Group. All rights reserved.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
